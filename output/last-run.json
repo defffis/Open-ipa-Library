@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:48:15Z",
+  "updatedAt": "2026-12-24T08:53:00Z",
   "status": "partial",
   "sourcesProcessed": 3,
   "sourcesOk": 1,
@@ -16,7 +16,7 @@
   "sourceErrors": [
     {
       "sourceId": "decrypt-day",
-      "error": "HTTP 404 from https://decrypt.day/app/list"
+      "error": "HTTP 403 from https://decrypt.day/app/list"
     },
     {
       "sourceId": "armconverter",
